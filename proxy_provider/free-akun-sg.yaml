@@ -1,6 +1,6 @@
 proxies:
-- name: 🇸🇬 vDC6NSpL
-  server: sogood.linefriends.com
+- name: 🇸🇬 1BSWaPGn
+  server: quiz.vidio.com
   port: 80
   type: vmess
   uuid: 6fea1649-425b-4092-bf53-29792152c925
@@ -13,7 +13,7 @@ proxies:
     path: /sshkit/Ertusg86/635014638c264/
     headers:
       Host: 15.235.147.186
-- name: 🇸🇬 vWgOjk3N
+- name: 🇸🇬 rIrFChXa
   server: 104.17.3.81
   port: 80
   type: vmess
@@ -27,8 +27,8 @@ proxies:
     path: /vmess
     headers:
       Host: 139.99.61.154
-- name: 🇸🇬 eY70jFqB
-  server: quiz.vidio.com
+- name: 🇸🇬 AwYdBmz8
+  server: cdn.appsflyer.com
   port: 80
   type: vmess
   uuid: 66f7af16-9d20-4df2-9849-0f65a8bb5527
@@ -41,8 +41,8 @@ proxies:
     path: /
     headers:
       Host: 15.235.202.196
-- name: 🇸🇬 vpDeWllf
-  server: 104.17.3.81
+- name: 🇸🇬 weuEXq74
+  server: quiz.vidio.com
   port: 80
   type: vmess
   uuid: ce3868a4-e2ca-4a6f-8731-e7e88d098886
