@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇬 miSA7QP5
+- name: 🇸🇬 ubMXuLRH
   server: quiz.vidio.com
   port: 80
   type: vmess
@@ -13,7 +13,35 @@ proxies:
     path: /sshkit/Ertusg86/635014638c264/
     headers:
       Host: 15.235.147.186
-- name: 🇸🇬 yxf3OHNu
+- name: 🇸🇬 rGRmRflY
+  server: sogood.linefriends.com
+  port: 80
+  type: vmess
+  uuid: 52573c40-7e29-11ed-b539-205c6d5f5d78
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /fastssh
+    headers:
+      Host: zoom.us
+- name: 🇸🇬 9nfHdAbZ
+  server: sogood.linefriends.com
+  port: 80
+  type: vmess
+  uuid: ce3868a4-e2ca-4a6f-8731-e7e88d098886
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 139.99.61.53
+- name: 🇸🇬 6bpwY4hy
   server: 104.17.3.81
   port: 80
   type: vmess
@@ -27,8 +55,8 @@ proxies:
     path: /vmess
     headers:
       Host: 139.99.61.154
-- name: 🇸🇬 udaR0zyf
-  server: zendesk1.grab.com
+- name: 🇸🇬 1BFsSSSt
+  server: cdn.appsflyer.com
   port: 80
   type: vmess
   uuid: 66f7af16-9d20-4df2-9849-0f65a8bb5527
@@ -41,17 +69,3 @@ proxies:
     path: /
     headers:
       Host: 15.235.202.196
-- name: 🇸🇬 L3C6tuQ2
-  server: zendesk1.grab.com
-  port: 80
-  type: vmess
-  uuid: ce3868a4-e2ca-4a6f-8731-e7e88d098886
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 139.99.61.53
