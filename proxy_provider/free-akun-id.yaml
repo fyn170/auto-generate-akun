@@ -1,18 +1,6 @@
 proxies:
-- name: 🇮🇩 YnDs9PiV
+- name: 🇮🇩 l0Zl1Q6W
   server: quiz.vidio.com
-  port: 80
-  type: vmess
-  uuid: 6211eb8a-e5ca-40f3-980f-a7ae6e95e5cb
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vmess
-- name: 🇮🇩 RM7WMeEv
-  server: zendesk1.grab.com
   port: 80
   type: vmess
   uuid: 6211eb8a-e5ca-40f3-980f-a7ae6e95e5cb
@@ -25,3 +13,15 @@ proxies:
     path: /vmess
     headers:
       Host: 103.157.27.148
+- name: 🇮🇩 ZwkJsmTJ
+  server: zendesk1.grab.com
+  port: 80
+  type: vmess
+  uuid: 6211eb8a-e5ca-40f3-980f-a7ae6e95e5cb
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess
