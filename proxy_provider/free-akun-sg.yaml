@@ -1,5 +1,5 @@
 proxies:
-- name: 🇸🇬 m3Smhlst
+- name: 🇸🇬 c0QJmpvm
   server: 104.17.3.81
   port: 80
   type: vmess
@@ -13,8 +13,8 @@ proxies:
     path: /graphql
     headers:
       Host: 157.230.36.235
-- name: 🇸🇬 9TkgfhiU
-  server: cdn.appsflyer.com
+- name: 🇸🇬 8X5Al4iv
+  server: 104.17.3.81
   port: 80
   type: vmess
   uuid: 6fea1649-425b-4092-bf53-29792152c925
@@ -27,49 +27,7 @@ proxies:
     path: /sshkit/Ertusg86/635014638c264/
     headers:
       Host: 15.235.147.186
-- name: 🇸🇬 vqjc8ZCb
-  server: zendesk1.grab.com
-  port: 80
-  type: vmess
-  uuid: 52573c40-7e29-11ed-b539-205c6d5f5d78
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /fastssh
-    headers:
-      Host: zoom.us
-- name: 🇸🇬 TnyQuvpK
-  server: sogood.linefriends.com
-  port: 80
-  type: vmess
-  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: 139.99.61.154
-- name: 🇸🇬 RxjXQ4qa
-  server: 104.17.3.81
-  port: 80
-  type: vmess
-  uuid: 66f7af16-9d20-4df2-9849-0f65a8bb5527
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 15.235.202.196
-- name: 🇸🇬 TKl0tVfy
+- name: 🇸🇬 vGbYjYls
   server: 104.17.3.81
   port: 80
   type: vmess
@@ -83,3 +41,31 @@ proxies:
     path: /
     headers:
       Host: 139.99.61.53
+- name: 🇸🇬 MpBpj4Fl
+  server: sogood.linefriends.com
+  port: 80
+  type: vmess
+  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: 139.99.61.154
+- name: 🇸🇬 pvCGbL8l
+  server: cdn.appsflyer.com
+  port: 80
+  type: vmess
+  uuid: 66f7af16-9d20-4df2-9849-0f65a8bb5527
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 15.235.202.196
